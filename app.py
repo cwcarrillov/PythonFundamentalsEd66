@@ -7,7 +7,15 @@ st.write("Elaborado por: Carlos Carrillo ")
 modulo = st.sidebar.selectbox("Seleccione un módulo", ["Listas", "Arreglos", "Funciones", "POO"])
 
 if modulo == "Listas":
-  st.wite("Te encuentras en el módulo de Listas")
+  
+  st.write("Te encuentras en el módulo de Listas")
+  valor_inicial = st.number_input("Ingresa el valor inicial de tu lista", value= 0)
+  valor_final = st.number_input("Ingresa el valor final de tu lista", value= 10)
+  lista = list(range(valor_inicial, valor_final))
+  st.write(lista)
+
+
+
 elif modulo == "Arreglos":
   st.write("Te encuentras en el módulo de Arreglos")
 elif modulo == "Funciones":
