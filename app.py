@@ -1,5 +1,7 @@
-import streamlit
+import streamlit as st
 
-streamlit.title("Especialización en python for Analytics")
-streamlit.sidebar.title("Parámetros")
-streamlit.write("Elaborado por: Carlos Carrillo ")
+st.title("Especialización en python for Analytics")
+st.sidebar.title("Parámetros")
+st.write("Elaborado por: Carlos Carrillo ")
+
+st.selectbox("Seleccione un módulo", ["Listas", "Arreglos", "Funciones", "POO"])
